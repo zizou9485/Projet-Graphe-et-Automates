@@ -1,0 +1,1860 @@
+=== TRACES D'EXECUTION - PROJET FLOYD-WARSHALL ===
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe1.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    5  INF 
+   1 | INF    0    3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    5  INF 
+   1 | INF    0    3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    4    6 
+   1 | INF    0    3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    4    6 
+   1 | INF    0    3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    4    6 
+   1 | INF    0    3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : 4) : 0 -> 1 -> 2
+   Chemin 0 -> 3 (Cout : 6) : 0 -> 1 -> 3
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 (Cout : 3) : 1 -> 2
+   Chemin 1 -> 3 (Cout : 5) : 1 -> 3
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 3 (Cout : 2) : 2 -> 3
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 2 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe2.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    5  INF 
+   1 | INF    0   -3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    5  INF 
+   1 | INF    0   -3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -2    6 
+   1 | INF    0   -3    5 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -2    0 
+   1 | INF    0   -3   -1 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    2 
+   1 |   1    1    1    2 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -2    0 
+   1 | INF    0   -3   -1 
+   2 | INF  INF    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    1    2 
+   1 |   1    1    1    2 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : -2) : 0 -> 1 -> 2
+   Chemin 0 -> 3 (Cout : 0) : 0 -> 1 -> 2 -> 3
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 (Cout : -3) : 1 -> 2
+   Chemin 1 -> 3 (Cout : -1) : 1 -> 2 -> 3
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 3 (Cout : 2) : 2 -> 3
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 2 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe3.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 | INF    4    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 | INF    4    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5    3 
+   1 | INF    0   -3    2 
+   2 | INF    4    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -1   -5   -3 
+   1 | INF    0   -3   -1 
+   2 | INF    4    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    0    2 
+   1 |   1    1    1    2 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -1   -5   -3 
+   1 | INF    0   -3   -1 
+   2 | INF    4    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    0    2 
+   1 |   1    1    1    2 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : -1) : 0 -> 2 -> 1
+   Chemin 0 -> 2 (Cout : -5) : 0 -> 2
+   Chemin 0 -> 3 (Cout : -3) : 0 -> 2 -> 3
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 (Cout : -3) : 1 -> 2
+   Chemin 1 -> 3 (Cout : -1) : 1 -> 2 -> 3
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 (Cout : 4) : 2 -> 1
+   Chemin 2 -> 3 (Cout : 2) : 2 -> 3
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 2 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe4.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 | INF   -1    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 | INF   -1    0    2 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5    3 
+   1 | INF    0   -3    2 
+   2 | INF   -1   -4    1 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    1 
+   1 |   1    1    1    1 
+   2 |   2    2    1    1 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -6   -9   -8 
+   1 | INF   -4   -7   -6 
+   2 | INF   -5   -8   -7 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    1    1 
+   1 |   1    2    1    1 
+   2 |   2    2    1    1 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -6   -9   -8 
+   1 | INF   -4   -7   -6 
+   2 | INF   -5   -8   -7 
+   3 | INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    1    1 
+   1 |   1    2    1    1 
+   2 |   2    2    1    1 
+   3 |   3    3    3    3 
+
+/!\ RESULTAT : CIRCUIT ABSORBANT DETECTE.
+Impossible de lister les plus courts chemins (non définis).
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe5.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 |   6    4    0    2 
+   3 | INF  INF    2    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF    0   -3    2 
+   2 |   6    4    0    2 
+   3 | INF  INF    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5    3 
+   1 | INF    0   -3    2 
+   2 |   6    4    0    2 
+   3 | INF  INF    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    1 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -1   -5   -3 
+   1 |   3    0   -3   -1 
+   2 |   6    4    0    2 
+   3 |   8    6    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    0    2 
+   1 |   2    1    1    2 
+   2 |   2    2    2    2 
+   3 |   2    2    3    3 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -1   -5   -3 
+   1 |   3    0   -3   -1 
+   2 |   6    4    0    2 
+   3 |   8    6    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    2    0    2 
+   1 |   2    1    1    2 
+   2 |   2    2    2    2 
+   3 |   2    2    3    3 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : -1) : 0 -> 2 -> 1
+   Chemin 0 -> 2 (Cout : -5) : 0 -> 2
+   Chemin 0 -> 3 (Cout : -3) : 0 -> 2 -> 3
+   Chemin 1 -> 0 (Cout : 3) : 1 -> 2 -> 0
+   Chemin 1 -> 2 (Cout : -3) : 1 -> 2
+   Chemin 1 -> 3 (Cout : -1) : 1 -> 2 -> 3
+   Chemin 2 -> 0 (Cout : 6) : 2 -> 0
+   Chemin 2 -> 1 (Cout : 4) : 2 -> 1
+   Chemin 2 -> 3 (Cout : 2) : 2 -> 3
+   Chemin 3 -> 0 (Cout : 8) : 3 -> 2 -> 0
+   Chemin 3 -> 1 (Cout : 6) : 3 -> 2 -> 1
+   Chemin 3 -> 2 (Cout : 2) : 3 -> 2
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe6.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF   -1   -3    2 
+   2 |   6    4    0    2 
+   3 | INF  INF    2    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1   -5  INF 
+   1 | INF   -1   -3    2 
+   2 |   6    4    0    2 
+   3 | INF  INF    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0    0    0 
+   1 |   1    1    1    1 
+   2 |   2    2    2    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    0   -5    2 
+   1 | INF   -2   -5    0 
+   2 |   6    2   -3    2 
+   3 | INF  INF    2    0 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    0    1 
+   1 |   1    1    1    1 
+   2 |   2    1    1    2 
+   3 |   3    3    3    3 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |   0   -3   -8   -6 
+   1 |   1   -3   -8   -6 
+   2 |   3   -1   -6   -4 
+   3 |   5    1   -4   -8 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   0    1    1    2 
+   1 |   2    1    1    2 
+   2 |   2    1    1    2 
+   3 |   2    1    1    2 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3 
+     +--------------------
+   0 |  -1   -5  -10  -14 
+   1 |  -1   -5  -10  -14 
+   2 |   1   -3   -8  -12 
+   3 |  -3   -7  -12  -16 
+
+--- Matrice P ---
+         0    1    2    3 
+     +--------------------
+   0 |   2    1    1    2 
+   1 |   2    1    1    2 
+   2 |   2    1    1    2 
+   3 |   2    1    1    2 
+
+/!\ RESULTAT : CIRCUIT ABSORBANT DETECTE.
+Impossible de lister les plus courts chemins (non définis).
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe7.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2   -5  INF  INF  INF  INF 
+   1 | INF    3   -3    3  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 | INF  INF    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    0    0    0    0    0    0 
+   1 |   1    1    1    1    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2   -5  INF  INF  INF  INF 
+   1 | INF    3   -3    3  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 | INF  INF    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    0    0    0    0    0    0 
+   1 |   1    1    1    1    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2   -5    5  INF  INF  INF 
+   1 | INF    3   -3    3  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 | INF  INF    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    0    0    1    0    0    0 
+   1 |   1    1    1    1    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0   -1   -5   -2  INF  INF  INF 
+   1 |   4    1   -3    0  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 |   9    6    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2    0    2    0    0    0 
+   1 |   2    2    1    2    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   2    2    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0   -1   -5   -2  INF  INF  INF 
+   1 |   4    1   -3    0  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 |   9    6    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2    0    2    0    0    0 
+   1 |   2    2    1    2    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   2    2    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0   -1   -5   -2  INF  INF  INF 
+   1 |   4    1   -3    0  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 |   9    6    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2  INF 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2    0    2    0    0    0 
+   1 |   2    2    1    2    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   2    2    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 6 (Pivot 5) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0   -1   -5   -2  INF  INF  INF 
+   1 |   4    1   -3    0  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 |   9    6    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2    0 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2    0    2    0    0    0 
+   1 |   2    2    1    2    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   2    2    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    5 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+=== APRES ITERATION k = 7 (Pivot 6) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0   -1   -5   -2  INF  INF  INF 
+   1 |   4    1   -3    0  INF  INF  INF 
+   2 |   7    4    0    3  INF  INF  INF 
+   3 |   9    6    2    0  INF  INF  INF 
+   4 | INF  INF  INF  INF    0    2    0 
+   5 | INF  INF  INF  INF    5    0   -2 
+   6 | INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6 
+     +-----------------------------------
+   0 |   0    2    0    2    0    0    0 
+   1 |   2    2    1    2    1    1    1 
+   2 |   2    2    2    2    2    2    2 
+   3 |   2    2    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    5 
+   5 |   5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : -1) : 0 -> 2 -> 1
+   Chemin 0 -> 2 (Cout : -5) : 0 -> 2
+   Chemin 0 -> 3 (Cout : -2) : 0 -> 2 -> 3
+   Chemin 0 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 0 -> 5 : PAS DE CHEMIN (Infini)
+   Chemin 0 -> 6 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 0 (Cout : 4) : 1 -> 2 -> 0
+   Chemin 1 -> 2 (Cout : -3) : 1 -> 2
+   Chemin 1 -> 3 (Cout : 0) : 1 -> 2 -> 3
+   Chemin 1 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 5 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 6 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 0 (Cout : 7) : 2 -> 0
+   Chemin 2 -> 1 (Cout : 4) : 2 -> 1
+   Chemin 2 -> 3 (Cout : 3) : 2 -> 3
+   Chemin 2 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 5 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 6 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 0 (Cout : 9) : 3 -> 2 -> 0
+   Chemin 3 -> 1 (Cout : 6) : 3 -> 2 -> 1
+   Chemin 3 -> 2 (Cout : 2) : 3 -> 2
+   Chemin 3 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 5 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 6 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 5 (Cout : 2) : 4 -> 5
+   Chemin 4 -> 6 (Cout : 0) : 4 -> 5 -> 6
+   Chemin 5 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 5 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 5 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 5 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 5 -> 4 (Cout : 5) : 5 -> 4
+   Chemin 5 -> 6 (Cout : -2) : 5 -> 6
+   Chemin 6 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 6 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 6 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 6 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 6 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 6 -> 5 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe8.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1    4 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    1 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1    3 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    2 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1    3 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    2 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1    3 
+   1 | INF    0  INF  INF    3 
+   2 | INF  INF    0    1    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    2 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : 2) : 0 -> 2
+   Chemin 0 -> 3 (Cout : 1) : 0 -> 3
+   Chemin 0 -> 4 (Cout : 3) : 0 -> 2 -> 4
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 4 (Cout : 3) : 1 -> 4
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 3 (Cout : 1) : 2 -> 3
+   Chemin 2 -> 4 (Cout : 1) : 2 -> 4
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 4 (Cout : 4) : 3 -> 4
+   Chemin 4 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 1 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 3 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe9.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    3 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    2 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    3 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    1 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    2 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    3 
+   1 | INF    0  INF  INF  INF 
+   2 | INF    4    0   -2    1 
+   3 | INF    7  INF    0    4 
+   4 | INF    3  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    2 
+   1 |   1    1    1    1    1 
+   2 |   2    4    2    2    2 
+   3 |   3    4    3    3    3 
+   4 |   4    4    4    4    4 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : 2) : 0 -> 2
+   Chemin 0 -> 3 (Cout : 0) : 0 -> 2 -> 3
+   Chemin 0 -> 4 (Cout : 3) : 0 -> 2 -> 4
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 (Cout : 4) : 2 -> 4 -> 1
+   Chemin 2 -> 3 (Cout : -2) : 2 -> 3
+   Chemin 2 -> 4 (Cout : 1) : 2 -> 4
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 (Cout : 7) : 3 -> 4 -> 1
+   Chemin 3 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 4 (Cout : 4) : 3 -> 4
+   Chemin 4 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 1 (Cout : 3) : 4 -> 1
+   Chemin 4 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 3 : PAS DE CHEMIN (Infini)
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe10.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -7  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -7  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -7  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0  INF 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -7   -9    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    2    4 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    4 
+   1 | INF    0  INF  INF  INF 
+   2 | INF  INF    0   -2    2 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -7   -9   -5 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    3 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    3 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    2    3 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1   -3   -5   -1 
+   1 | INF    0  INF  INF  INF 
+   2 | INF    5   -5   -7   -3 
+   3 | INF    7   -3   -5   -1 
+   4 | INF   -2  -12  -14  -10 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    4    2    3 
+   1 |   1    1    1    1    1 
+   2 |   2    4    4    2    3 
+   3 |   3    4    4    2    3 
+   4 |   4    4    4    2    3 
+
+/!\ RESULTAT : CIRCUIT ABSORBANT DETECTE.
+Impossible de lister les plus courts chemins (non définis).
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe11.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    2  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -1  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    2  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -1  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 | INF    2  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -1  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0  INF 
+   1 | INF    2  INF  INF  INF 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    2    4 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    4 
+   1 | INF    2  INF  INF  INF 
+   2 | INF  INF    0   -2    2 
+   3 | INF  INF  INF    0    4 
+   4 | INF    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    3 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    3 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    2    4 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    4 
+   1 | INF    2  INF  INF  INF 
+   2 | INF    5    0   -2    2 
+   3 | INF    7    3    0    4 
+   4 | INF    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    3 
+   1 |   1    1    1    1    1 
+   2 |   2    4    2    2    3 
+   3 |   3    4    4    3    3 
+   4 |   4    4    4    2    4 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : 2) : 0 -> 2
+   Chemin 0 -> 3 (Cout : 0) : 0 -> 2 -> 3
+   Chemin 0 -> 4 (Cout : 4) : 0 -> 2 -> 3 -> 4
+   Chemin 1 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 2 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 3 : PAS DE CHEMIN (Infini)
+   Chemin 1 -> 4 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 2 -> 1 (Cout : 5) : 2 -> 3 -> 4 -> 1
+   Chemin 2 -> 3 (Cout : -2) : 2 -> 3
+   Chemin 2 -> 4 (Cout : 2) : 2 -> 3 -> 4
+   Chemin 3 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 3 -> 1 (Cout : 7) : 3 -> 4 -> 1
+   Chemin 3 -> 2 (Cout : 3) : 3 -> 4 -> 2
+   Chemin 3 -> 4 (Cout : 4) : 3 -> 4
+   Chemin 4 -> 0 : PAS DE CHEMIN (Infini)
+   Chemin 4 -> 1 (Cout : 3) : 4 -> 1
+   Chemin 4 -> 2 (Cout : -1) : 4 -> 2
+   Chemin 4 -> 3 (Cout : -3) : 4 -> 2 -> 3
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe12.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 |   1    0  INF  INF    1 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF    7    0    4 
+   4 | INF    3   -1  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    1    1    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1  INF 
+   1 |   1    0    3    2    1 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF    7    0    4 
+   4 | INF    3   -1  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    0 
+   1 |   1    1    0    0    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   4    4    4    4    4 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    1    2 
+   1 |   1    0    3    2    1 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF    7    0    4 
+   4 |   4    3   -1    5    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    0    1 
+   1 |   1    1    0    0    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   1    4    4    0    4 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    2 
+   1 |   1    0    3    1    1 
+   2 | INF  INF    0   -2  INF 
+   3 | INF  INF    7    0    4 
+   4 |   4    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    1 
+   1 |   1    1    0    2    1 
+   2 |   2    2    2    2    2 
+   3 |   3    3    3    3    3 
+   4 |   1    4    4    2    4 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    2    0    2 
+   1 |   1    0    3    1    1 
+   2 | INF  INF    0   -2    2 
+   3 | INF  INF    7    0    4 
+   4 |   4    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    0    2    1 
+   1 |   1    1    0    2    1 
+   2 |   2    2    2    2    3 
+   3 |   3    3    3    3    3 
+   4 |   1    4    4    2    4 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    1    1   -1    2 
+   1 |   1    0    0   -2    1 
+   2 |   6    5    0   -2    2 
+   3 |   8    7    3    0    4 
+   4 |   4    3   -1   -3    0 
+
+--- Matrice P ---
+         0    1    2    3    4 
+     +-------------------------
+   0 |   0    0    4    2    1 
+   1 |   1    1    4    2    1 
+   2 |   1    4    2    2    3 
+   3 |   1    4    4    3    3 
+   4 |   1    4    4    2    4 
+
+RESULTAT : Pas de circuit absorbant.
+
+--- LISTE COMPLETE DES PLUS COURTS CHEMINS ---
+   Chemin 0 -> 1 (Cout : 1) : 0 -> 1
+   Chemin 0 -> 2 (Cout : 1) : 0 -> 1 -> 4 -> 2
+   Chemin 0 -> 3 (Cout : -1) : 0 -> 1 -> 4 -> 2 -> 3
+   Chemin 0 -> 4 (Cout : 2) : 0 -> 1 -> 4
+   Chemin 1 -> 0 (Cout : 1) : 1 -> 0
+   Chemin 1 -> 2 (Cout : 0) : 1 -> 4 -> 2
+   Chemin 1 -> 3 (Cout : -2) : 1 -> 4 -> 2 -> 3
+   Chemin 1 -> 4 (Cout : 1) : 1 -> 4
+   Chemin 2 -> 0 (Cout : 6) : 2 -> 3 -> 4 -> 1 -> 0
+   Chemin 2 -> 1 (Cout : 5) : 2 -> 3 -> 4 -> 1
+   Chemin 2 -> 3 (Cout : -2) : 2 -> 3
+   Chemin 2 -> 4 (Cout : 2) : 2 -> 3 -> 4
+   Chemin 3 -> 0 (Cout : 8) : 3 -> 4 -> 1 -> 0
+   Chemin 3 -> 1 (Cout : 7) : 3 -> 4 -> 1
+   Chemin 3 -> 2 (Cout : 3) : 3 -> 4 -> 2
+   Chemin 3 -> 4 (Cout : 4) : 3 -> 4
+   Chemin 4 -> 0 (Cout : 4) : 4 -> 1 -> 0
+   Chemin 4 -> 1 (Cout : 3) : 4 -> 1
+   Chemin 4 -> 2 (Cout : -1) : 4 -> 2
+   Chemin 4 -> 3 (Cout : -3) : 4 -> 2 -> 3
+----------------------------------------------
+
+
+#######################################################
+### TRAITEMENT DU FICHIER : graphe13.txt
+#######################################################
+
+=== ETAT INITIAL ===
+
+--- Matrice des Distances (L0) ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    2    1  INF  INF  INF  INF 
+   1 |   1    0  INF  INF    1  INF  INF  INF 
+   2 | INF  INF    0   -2  INF  INF  INF  INF 
+   3 | INF  INF    7    0    4  INF  INF  INF 
+   4 | INF    3   -1  INF    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice des Predecesseurs (P0) ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    0    0    0    0    0    0 
+   1 |   1    1    1    1    1    1    1    1 
+   2 |   2    2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 1 (Pivot 0) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    2    1  INF  INF  INF  INF 
+   1 |   1    0    3    2    1  INF  INF  INF 
+   2 | INF  INF    0   -2  INF  INF  INF  INF 
+   3 | INF  INF    7    0    4  INF  INF  INF 
+   4 | INF    3   -1  INF    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    0    0    0    0    0    0 
+   1 |   1    1    0    0    1    1    1    1 
+   2 |   2    2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3    3 
+   4 |   4    4    4    4    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 2 (Pivot 1) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    2    1    2  INF  INF  INF 
+   1 |   1    0    3    2    1  INF  INF  INF 
+   2 | INF  INF    0   -2  INF  INF  INF  INF 
+   3 | INF  INF    7    0    4  INF  INF  INF 
+   4 |   4    3   -1    5    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    0    0    1    0    0    0 
+   1 |   1    1    0    0    1    1    1    1 
+   2 |   2    2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3    3 
+   4 |   1    4    4    0    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 3 (Pivot 2) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    2    0    2  INF  INF  INF 
+   1 |   1    0    3    1    1  INF  INF  INF 
+   2 | INF  INF    0   -2  INF  INF  INF  INF 
+   3 | INF  INF    7    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    0    2    1    0    0    0 
+   1 |   1    1    0    2    1    1    1    1 
+   2 |   2    2    2    2    2    2    2    2 
+   3 |   3    3    3    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 4 (Pivot 3) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    2    0    2  INF  INF  INF 
+   1 |   1    0    3    1    1  INF  INF  INF 
+   2 | INF  INF    0   -2    2  INF  INF  INF 
+   3 | INF  INF    7    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    0    2    1    0    0    0 
+   1 |   1    1    0    2    1    1    1    1 
+   2 |   2    2    2    2    3    2    2    2 
+   3 |   3    3    3    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 5 (Pivot 4) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    1   -1    2  INF  INF  INF 
+   1 |   1    0    0   -2    1  INF  INF  INF 
+   2 |   6    5    0   -2    2  INF  INF  INF 
+   3 |   8    7    3    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2    0   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    4    2    1    0    0    0 
+   1 |   1    1    4    2    1    1    1    1 
+   2 |   1    4    2    2    3    2    2    2 
+   3 |   1    4    4    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    6    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 6 (Pivot 5) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    1   -1    2  INF  INF  INF 
+   1 |   1    0    0   -2    1  INF  INF  INF 
+   2 |   6    5    0   -2    2  INF  INF  INF 
+   3 |   8    7    3    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF    0    1  INF 
+   6 | INF  INF  INF  INF  INF   -2   -1   -2 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    4    2    1    0    0    0 
+   1 |   1    1    4    2    1    1    1    1 
+   2 |   1    4    2    2    3    2    2    2 
+   3 |   1    4    4    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    5    5    5 
+   6 |   6    6    6    6    6    6    5    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 7 (Pivot 6) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    1   -1    2  INF  INF  INF 
+   1 |   1    0    0   -2    1  INF  INF  INF 
+   2 |   6    5    0   -2    2  INF  INF  INF 
+   3 |   8    7    3    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF   -1    0   -2 
+   6 | INF  INF  INF  INF  INF   -3   -2   -4 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    4    2    1    0    0    0 
+   1 |   1    1    4    2    1    1    1    1 
+   2 |   1    4    2    2    3    2    2    2 
+   3 |   1    4    4    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    6    5    6 
+   6 |   6    6    6    6    6    6    5    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+=== APRES ITERATION k = 8 (Pivot 7) ===
+
+--- Matrice L ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    1    1   -1    2  INF  INF  INF 
+   1 |   1    0    0   -2    1  INF  INF  INF 
+   2 |   6    5    0   -2    2  INF  INF  INF 
+   3 |   8    7    3    0    4  INF  INF  INF 
+   4 |   4    3   -1   -3    0  INF  INF  INF 
+   5 | INF  INF  INF  INF  INF   -1    0   -2 
+   6 | INF  INF  INF  INF  INF   -3   -2   -4 
+   7 | INF  INF  INF  INF  INF  INF  INF    0 
+
+--- Matrice P ---
+         0    1    2    3    4    5    6    7 
+     +----------------------------------------
+   0 |   0    0    4    2    1    0    0    0 
+   1 |   1    1    4    2    1    1    1    1 
+   2 |   1    4    2    2    3    2    2    2 
+   3 |   1    4    4    3    3    3    3    3 
+   4 |   1    4    4    2    4    4    4    4 
+   5 |   5    5    5    5    5    6    5    6 
+   6 |   6    6    6    6    6    6    5    6 
+   7 |   7    7    7    7    7    7    7    7 
+
+/!\ RESULTAT : CIRCUIT ABSORBANT DETECTE.
+Impossible de lister les plus courts chemins (non définis).
+
+
